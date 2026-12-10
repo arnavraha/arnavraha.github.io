@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arnav Raha</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<meta property="og:title" content="Arnav Raha">
+<meta property="og:description" content="PhD candidate at Columbia studying hierarchical reinforcement learning in brains and agents.">
+<meta property="og:image" content="photo.jpg">
+<meta name="claude:search" content="A single-page academic homepage for a computational neuroscience PhD student. Visitors read a short research summary, selected papers, outreach, and contact links. Clean single-column layout with a teal header band and a hand-drawn sketch of the author with lab animals, similar to a personal academic website or researcher profile.">
+<meta name="description" content="Arnav Raha — PhD candidate in Neurobiology & Behavior at Columbia University, studying hierarchical reinforcement learning in songbirds and AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, precise, a researcher introducing himself
+   IDEA: a lab notebook page with his own drawings pasted in
+   PICTURE: his animal self-portrait beside the bio
+   COLOUR+TYPE: deep teal header band, white paper, orange accent; Newsreader headings + Inter body
+   LAYOUT: one 800px column (matching ines-f-as.github.io proportions), header with photo, figure, then short sections */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121416);--ink:light-dark(#16181b,#e9eaec);--soft:light-dark(#5b6068,#a4a9b0);--rule:light-dark(#e4e5e8,#2a2d31);--acc:light-dark(#d4551f,#ff8a55);--teal:light-dark(#3a8781,#25585a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:800px;margin:0 auto;padding:0 16px 32px}
+h1,h2{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:24px;margin:32px 0 12px}
+p{margin:0 0 14px}
+main p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+@media(max-width:560px){main p{text-align:left;hyphens:manual;-webkit-hyphens:manual}}
+a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px;text-decoration-thickness:1.5px}
+a:hover{color:var(--acc)}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.band-top{background:var(--teal);color:#fff}
+.top{max-width:800px;margin:0 auto;padding:32px 16px;display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:28px;align-items:center}
+h1{font-size:40px}
+.role{color:#fff;text-wrap:balance;margin:10px 0 18px;font-size:16px}
+.ph{width:120px;height:120px;border-radius:50%;overflow:hidden;background:rgba(255,255,255,.15);display:grid;place-items:center;font:500 40px Newsreader,serif;color:#fff;box-shadow:0 0 0 3px #fff}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{display:inline-flex;align-items:center;min-height:40px;padding:0 15px;border:1px solid #fff;border-radius:999px;background:#fff;color:#24524f;text-decoration:none;font-size:14.5px;font-weight:500}
+.links a:hover{background:rgba(255,255,255,.85)}
+.top a:focus-visible{outline-color:#fff}
+@media(max-width:560px){.top{grid-template-columns:1fr}.ph{order:-1;width:104px;height:104px}}
+</style>
+<header class="band-top"><div class="top">
+  <div>
+    <h1>Arnav Raha</h1>
+    <p class="role">PhD candidate, Neurobiology &amp; Behavior · Zuckerman Institute, Columbia University</p>
+    <nav class="links">
+      <a href="cv.pdf">CV</a>
+      <a href="https://scholar.google.com/citations?user=gbD3JzcAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://github.com/pantamallion">GitHub</a>
+      <a href="https://www.linkedin.com/in/arnavraha">LinkedIn</a>
+      <a href="https://bsky.app/profile/arnavraha.bsky.social">Bluesky</a>
+    </nav>
+  </div>
+  <!-- Put a square-ish photo named photo.jpg next to this file. Initials show until then. -->
+  <div class="ph"><img src="photo.jpg" alt="Arnav Raha" onerror="this.remove()">AR</div>
+</div></header>
+
+<main>
+
+
+
+
+<style>
+.about::after{content:"";display:block;clear:both}
+.me{float:right;width:160px;margin:2px 0 6px 22px}
+.me img{width:100%;height:auto;display:block}
+.me figcaption{color:var(--soft);font-size:11.5px;line-height:1.3;text-align:center;margin-top:4px}
+@media(max-width:560px){.me{float:none;width:150px;margin:4px auto 16px}}
+</style>
+<section class="about">
+  <h2>About</h2>
+  <p>I am interested in understanding how agents, biological or otherwise, learn and execute complex sequences of actions to achieve their goals. To study this, I combine experiments and computational modeling in songbirds to investigate how dopamine-based learning systems in the basal ganglia break a motor task into smaller units (here, the syllables of a song) and learn to reassemble them in the right order. Going forward, I hope to develop general principles of hierarchical and compositional reinforcement learning that let agents learn diverse tasks efficiently and robustly. I am co-advised by <a href="https://stachenfeld-lab.web.app/">Kim Stachenfeld</a> and <a href="https://gadagkar.zuckermaninstitute.columbia.edu/">Vikram Gadagkar</a> at Columbia's Zuckerman Institute.</p>
+  <figure class="me">
+    <img src="animals.png" alt="Me and the 5 animal models I&#39;ve worked with: my drawing of myself with a zebra finch, a fruit bat, a cockroach, a cuttlefish and a sea urchin" width="360" height="479">
+    <figcaption>Me and the 5 animal models I've worked with</figcaption>
+  </figure>
+  <p>I received my BS in Bioengineering from UC Berkeley, where I worked with <a href="https://www.michaelyartsev.com/index.html">Michael Yartsev</a> on <a href="https://www.cell.com/cell/fulltext/S0092-8674(19)30551-3">social behavior in fruit bats</a>. I have a general fondness for animals and have had the chance to work with a wide variety of them: birds, bats, cockroaches, cuttlefish, and sea urchins. Outside the lab, I like to climb, learn languages, and see Broadway shows.</p>
+</section>
+
+<style>
+.list{list-style:none;padding:0;margin:0}
+.list li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--rule)}
+.list li:last-child{border-bottom:1px solid var(--rule)}
+.yr{color:var(--soft);font-size:14px;padding-top:2px}
+.ti{font-weight:500;display:block}
+.au{color:var(--soft);font-size:14.5px;display:block}
+.au b{color:var(--ink);font-weight:600}
+.ve{font-size:14.5px;display:block}
+.ve i{font-style:italic}
+.tag{font-size:12.5px;font-weight:500;color:var(--acc);margin-left:4px}
+@media(max-width:480px){.list li{grid-template-columns:1fr;gap:2px}}
+</style>
+<section>
+  <h2>Publications</h2>
+  <ul class="list">
+    <li><span class="yr">In prep</span><div>
+      <span class="ti">Hierarchical reinforcement learning of complex motor sequences in the brain</span>
+      <span class="au"><b>Raha A</b>, Duffy A, Kasdin J, Nadler N, Fairhall A, Stachenfeld K, Gadagkar V</span>
+    </div></li>
+    <li><span class="yr">2025</span><div>
+      <a class="ti" href="https://doi.org/10.1038/s41586-025-08729-1">Natural behavior is learned through dopamine-mediated reinforcement</a>
+      <span class="au">Kasdin J, Duffy A, Nadler N, <b>Raha A</b>, Fairhall A, Stachenfeld K, Gadagkar V</span>
+      <span class="ve"><i>Nature</i></span>
+    </div></li>
+  </ul>
+</section>
+
+<style>
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 6px}
+.vid{display:block;text-decoration:none;font-size:14px;font-weight:500}
+.vid span.th{display:block;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:var(--rule);position:relative;margin-bottom:7px}
+.vid img{width:100%;height:100%;object-fit:cover;display:block}
+.vid span.th::after{content:"";position:absolute;left:50%;top:50%;width:0;height:0;margin:-11px 0 0 -7px;border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;filter:drop-shadow(0 1px 3px rgba(0,0,0,.5))}
+@media(max-width:560px){.vids{gap:8px}.vid{font-size:12.5px;line-height:1.35}}
+</style>
+<section>
+  <h2>Outreach</h2>
+  <p>A key part of science is communicating it. I have been lucky to hold several teaching roles and to give public talks about my work, and about things I simply find cool, a few of which you can watch below. I also currently lead <a href="https://cuno.zuckermaninstitute.columbia.edu/">Columbia University Neuroscience Outreach</a> (CUNO), a student organization that brings science to people of all ages and backgrounds. If you are interested in working with me or with CUNO on a science outreach project, please reach out!</p>
+  <!-- TODO: replace each "Watch on YouTube" with the video's title -->
+  <div class="vids">
+    <a class="vid" href="https://youtu.be/P7eQ7EafCQQ"><span class="th"><img src="https://i.ytimg.com/vi/P7eQ7EafCQQ/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"></span>Watch on YouTube</a>
+    <a class="vid" href="https://youtu.be/Xpofd0Y8KPo"><span class="th"><img src="https://i.ytimg.com/vi/Xpofd0Y8KPo/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"></span>Watch on YouTube</a>
+    <a class="vid" href="https://youtu.be/z5JyWsttBl0"><span class="th"><img src="https://i.ytimg.com/vi/z5JyWsttBl0/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"></span>Watch on YouTube</a>
+  </div>
+</section>
+
+<style>
+.contact p{margin:0}
+footer{color:var(--soft);font-size:13px;margin-top:56px}
+</style>
+<section class="contact" id="contact">
+  <h2>Contact</h2>
+  <p>Email: ar4307 [at] columbia [dot] edu</p>
+</section>
+<footer>© 2026 Arnav Raha</footer>
+
+</main>
+
+</body>
+</html>
